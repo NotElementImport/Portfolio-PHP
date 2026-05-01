@@ -1,0 +1,26 @@
+{
+    "name": "demo/slim-app",
+    "description": "Slim 4 + Eloquent + Redis demo",
+    "type": "project",
+    "require": {
+        "slim/slim": "^4.0",
+        "slim/psr7": "^1.0",
+        "illuminate/database": "^11.0",
+        "predis/predis": "^2.0",
+        "vlucas/phpdotenv": "^5.0",
+        "illuminate/events": "^11.51",
+        "illuminate/container": "^11.51",
+        "symfony/console": "^8.0",
+        "illuminate/filesystem": "^11.51",
+        "illuminate/cache": "^11.51",
+        "illuminate/config": "^11.51",
+        "illuminate/redis": "^11.51",
+        "illuminate/pagination": "^11.51"
+    },
+    "minimum-stability": "stable",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
