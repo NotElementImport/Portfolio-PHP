@@ -26,7 +26,7 @@ final class UserModel extends Model
     public    $timestamps = true;
 
     protected $fillable = ['username', 'password_hash'];
-    protected $hidden   = ['password_hash', 'deleted_at'];
+    protected $hidden   = ['password_hash', 'deleted_at', 'created_at', 'updated_at'];
 
     public function posts()
     {
